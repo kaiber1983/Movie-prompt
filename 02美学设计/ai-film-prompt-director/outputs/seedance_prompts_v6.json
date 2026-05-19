@@ -1,0 +1,410 @@
+{
+  "request": {
+    "script": "她推开门，看见父亲坐在黑暗里。桌上的遗书被风吹动。她想喊他，却发现父亲的手指轻轻动了一下。",
+    "duration": 60,
+    "style": "电影写实，冷峻悬疑，高质感",
+    "aspect_ratio": "16:9",
+    "mode": "I2V",
+    "shot_count": 8,
+    "remote_shot_json": true
+  },
+  "genre": "悬疑惊悚",
+  "sections": [
+    {
+      "title": "剧本理解 Agent 输出",
+      "content": "原始剧本：她推开门，看见父亲坐在黑暗里。桌上的遗书被风吹动。她想喊他，却发现父亲的手指轻轻动了一下。\n影片类型：悬疑惊悚\n识别人物：女儿、男主角、父亲\n核心场景：昏暗室内空间\n关键道具：遗书\n情绪基调：悬疑、压抑\n处理原则：把文学解释转化为可见动作、表情、道具变化、空间关系和光影变化。"
+    },
+    {
+      "title": "导演 Agent 输出",
+      "content": "采用电影短片式叙事：开场建立空间和情绪，中段通过细节推进信息，后段用动作或道具变化形成转折。镜头遵循延迟揭示原则，先给气氛，再给线索，最后给悬念；每个镜头只承担一个清晰叙事功能。"
+    },
+    {
+      "title": "摄影指导 Agent 输出",
+      "content": "每个镜头按 ShotBench 八维度设计：景别、取景、机位、焦段感、光照类型、光照条件、构图、运动。优先使用慢推入、固定机位、焦点转移、低角度、门框/前景遮挡和浅景深制造电影感。"
+    },
+    {
+      "title": "美术灯光 Agent 输出",
+      "content": "视觉风格：电影写实，冷峻悬疑，高质感。主场景为昏暗室内空间，类型为悬疑惊悚，整体情绪为悬疑、压抑。参考图先行：角色必须三视图，场景负责静态空间，道具负责关键视觉符号。"
+    },
+    {
+      "title": "连续性管理 Agent 输出",
+      "content": "同一角色全片使用同一三视图；同一场景使用同一场景参考图；关键道具在相关镜头保持一致；光源方向、人物站位、镜头轴线和色调不跳变。"
+    },
+    {
+      "title": "质检总监 Agent 输出",
+      "content": "所有镜头均输出 Seedance2.0 六标签提示词。I2V 模式下，静态外观由参考图承担，提示词只强化动态动作、运镜、声音和情绪变化。"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "CHAR01",
+      "asset_type": "角色参考图（三视图）",
+      "name": "女儿",
+      "path": "outputs/ref/角色_女儿_三视图.jpg",
+      "prompt": "masterpiece, best quality, highly detailed, consistent character identity, three-view character sheet, front view, side view, back view on one canvas, same character, same outfit, neutral pose, clean white background, cinematic realistic character design, 女儿, 悬疑惊悚, 悬疑、压抑, subtle facial features, production-ready costume, commercial photography, 8k resolution",
+      "negative_prompt": "low quality, blurry, bad anatomy, deformed hands, extra fingers, duplicated face, cropped, watermark, text, logo, oversaturated"
+    },
+    {
+      "asset_id": "CHAR02",
+      "asset_type": "角色参考图（三视图）",
+      "name": "男主角",
+      "path": "outputs/ref/角色_男主角_三视图.jpg",
+      "prompt": "masterpiece, best quality, highly detailed, consistent character identity, three-view character sheet, front view, side view, back view on one canvas, same character, same outfit, neutral pose, clean white background, cinematic realistic character design, 男主角, 悬疑惊悚, 悬疑、压抑, subtle facial features, production-ready costume, commercial photography, 8k resolution",
+      "negative_prompt": "low quality, blurry, bad anatomy, deformed hands, extra fingers, duplicated face, cropped, watermark, text, logo, oversaturated"
+    },
+    {
+      "asset_id": "CHAR03",
+      "asset_type": "角色参考图（三视图）",
+      "name": "父亲",
+      "path": "outputs/ref/角色_父亲_三视图.jpg",
+      "prompt": "masterpiece, best quality, highly detailed, consistent character identity, three-view character sheet, front view, side view, back view on one canvas, same character, same outfit, neutral pose, clean white background, cinematic realistic character design, 父亲, 悬疑惊悚, 悬疑、压抑, subtle facial features, production-ready costume, commercial photography, 8k resolution",
+      "negative_prompt": "low quality, blurry, bad anatomy, deformed hands, extra fingers, duplicated face, cropped, watermark, text, logo, oversaturated"
+    },
+    {
+      "asset_id": "SCENE01",
+      "asset_type": "场景参考图",
+      "name": "昏暗室内空间",
+      "path": "outputs/ref/场景_昏暗室内空间.jpg",
+      "prompt": "cinematic realistic environment concept art, 昏暗室内空间, 悬疑惊悚, 悬疑、压抑, high aesthetic, professional film lighting, coherent production design, rich material texture, clear spatial layout, 16:9",
+      "negative_prompt": "low quality, messy composition, inconsistent lighting, watermark, text"
+    },
+    {
+      "asset_id": "PROP01",
+      "asset_type": "道具参考图",
+      "name": "遗书",
+      "path": "outputs/ref/道具_遗书.jpg",
+      "prompt": "cinematic prop reference, 遗书, key story object, realistic texture, clean isolated presentation, high detail, neutral background, production design ready",
+      "negative_prompt": "low quality, blurry, watermark, text, extra objects"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "S001",
+      "start": 0.0,
+      "end": 7.5,
+      "story_function": "建立空间气氛",
+      "shot_size": "中远景",
+      "shot_framing": "前景遮挡取景",
+      "camera_movement": "缓慢推轨",
+      "camera_angle": "平视机位",
+      "lens_size": "35mm自然广角",
+      "composition": "主体位于三分线，前景形成遮挡",
+      "lighting_type": "低调光",
+      "lighting_condition": "低照度硬光",
+      "lighting": "低调光，环境暗部保留层次",
+      "action": "@女儿进入画面，动作放慢，目光被场景深处吸住；她推开门，看见父亲坐在黑暗里",
+      "emotion": "迟疑、压抑",
+      "sound": "低频环境音铺底",
+      "style": "电影写实，冷峻悬疑，高质感，低调光，环境暗部保留层次，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【0-7.5s】\n【运镜】中远景，缓慢推轨，平视机位，35mm自然广角\n【画面】@女儿进入画面，动作放慢，目光被场景深处吸住；她推开门，看见父亲坐在黑暗里（取景：前景遮挡取景；位置关系：主体位于三分线，前景形成遮挡；情绪目标：迟疑、压抑）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】低频环境音铺底\n【风格】电影写实，冷峻悬疑，高质感，低调光，环境暗部保留层次，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S002",
+      "start": 7.5,
+      "end": 15.0,
+      "story_function": "给出关键线索",
+      "shot_size": "特写",
+      "shot_framing": "中心取景",
+      "camera_movement": "固定机位",
+      "camera_angle": "略俯视45度",
+      "lens_size": "70mm中长焦",
+      "composition": "关键道具占据画面中心",
+      "lighting_type": "局部硬光",
+      "lighting_condition": "弱光局部照明",
+      "lighting": "局部硬光突出材质",
+      "action": "@女儿围绕关键线索产生细微反应，动作克制但清晰；桌上的遗书被风吹动",
+      "emotion": "不安、预兆",
+      "sound": "细微拟音被放大",
+      "style": "电影写实，冷峻悬疑，高质感，局部硬光突出材质，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【7.5-15s】\n【运镜】特写，固定机位，略俯视45度，70mm中长焦\n【画面】@女儿围绕关键线索产生细微反应，动作克制但清晰；桌上的遗书被风吹动（取景：中心取景；位置关系：关键道具占据画面中心；情绪目标：不安、预兆）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】细微拟音被放大\n【风格】电影写实，冷峻悬疑，高质感，局部硬光突出材质，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S003",
+      "start": 15.0,
+      "end": 22.5,
+      "story_function": "捕捉人物反应",
+      "shot_size": "近景",
+      "shot_framing": "脸部偏侧取景",
+      "camera_movement": "慢推入",
+      "camera_angle": "平视机位",
+      "lens_size": "50mm标准镜头",
+      "composition": "浅景深，背景信息虚化",
+      "lighting_type": "侧光",
+      "lighting_condition": "冷色低照度",
+      "lighting": "侧向光切过眼部",
+      "action": "@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下",
+      "emotion": "震惊、克制",
+      "sound": "呼吸声轻微增强",
+      "style": "电影写实，冷峻悬疑，高质感，侧向光切过眼部，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【15-22.5s】\n【运镜】近景，慢推入，平视机位，50mm标准镜头\n【画面】@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下（取景：脸部偏侧取景；位置关系：浅景深，背景信息虚化；情绪目标：震惊、克制）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】呼吸声轻微增强\n【风格】电影写实，冷峻悬疑，高质感，侧向光切过眼部，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S004",
+      "start": 22.5,
+      "end": 30.0,
+      "story_function": "推进关系与空间",
+      "shot_size": "中景",
+      "shot_framing": "过肩/门框取景",
+      "camera_movement": "轻微摇摄",
+      "camera_angle": "低角度",
+      "lens_size": "35mm自然广角",
+      "composition": "人物与空间形成压迫关系",
+      "lighting_type": "侧逆光",
+      "lighting_condition": "高反差低照度",
+      "lighting": "高反差侧逆光",
+      "action": "@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下",
+      "emotion": "紧张、逼近",
+      "sound": "环境声短暂抽空",
+      "style": "电影写实，冷峻悬疑，高质感，高反差侧逆光，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【22.5-30s】\n【运镜】中景，轻微摇摄，低角度，35mm自然广角\n【画面】@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下（取景：过肩/门框取景；位置关系：人物与空间形成压迫关系；情绪目标：紧张、逼近）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】环境声短暂抽空\n【风格】电影写实，冷峻悬疑，高质感，高反差侧逆光，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S005",
+      "start": 30.0,
+      "end": 37.5,
+      "story_function": "制造转折",
+      "shot_size": "极特写",
+      "shot_framing": "细节取景",
+      "camera_movement": "焦点转移",
+      "camera_angle": "贴近低角度",
+      "lens_size": "100mm微距感",
+      "composition": "动作细节占据画面下半部",
+      "lighting_type": "硬边光",
+      "lighting_condition": "低照度点状反光",
+      "lighting": "硬边光形成反光点",
+      "action": "@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下",
+      "emotion": "惊悚、反转",
+      "sound": "短促低频冲击",
+      "style": "电影写实，冷峻悬疑，高质感，硬边光形成反光点，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【30-37.5s】\n【运镜】极特写，焦点转移，贴近低角度，100mm微距感\n【画面】@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下（取景：细节取景；位置关系：动作细节占据画面下半部；情绪目标：惊悚、反转）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】短促低频冲击\n【风格】电影写实，冷峻悬疑，高质感，硬边光形成反光点，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S006",
+      "start": 37.5,
+      "end": 45.0,
+      "story_function": "情绪爆发",
+      "shot_size": "中近景",
+      "shot_framing": "主体压迫取景",
+      "camera_movement": "手持轻微晃动",
+      "camera_angle": "平视机位",
+      "lens_size": "50mm标准镜头",
+      "composition": "主体压近画面中心",
+      "lighting_type": "闪动环境光",
+      "lighting_condition": "不稳定光照",
+      "lighting": "光影轻微闪动",
+      "action": "@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下",
+      "emotion": "失控、冲击",
+      "sound": "音乐进入高点",
+      "style": "电影写实，冷峻悬疑，高质感，光影轻微闪动，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【37.5-45s】\n【运镜】中近景，手持轻微晃动，平视机位，50mm标准镜头\n【画面】@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下（取景：主体压迫取景；位置关系：主体压近画面中心；情绪目标：失控、冲击）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】音乐进入高点\n【风格】电影写实，冷峻悬疑，高质感，光影轻微闪动，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S007",
+      "start": 45.0,
+      "end": 52.5,
+      "story_function": "信息回收",
+      "shot_size": "全景",
+      "shot_framing": "大留白取景",
+      "camera_movement": "缓慢拉出",
+      "camera_angle": "高角度",
+      "lens_size": "24mm广角",
+      "composition": "人物被空间吞没，大留白",
+      "lighting_type": "环境冷光",
+      "lighting_condition": "低对比扩散光",
+      "lighting": "冷色环境光扩散",
+      "action": "@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下",
+      "emotion": "孤独、后劲",
+      "sound": "声音变空旷",
+      "style": "电影写实，冷峻悬疑，高质感，冷色环境光扩散，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【45-52.5s】\n【运镜】全景，缓慢拉出，高角度，24mm广角\n【画面】@女儿围绕关键线索产生细微反应，动作克制但清晰；她想喊他，却发现父亲的手指轻轻动了一下（取景：大留白取景；位置关系：人物被空间吞没，大留白；情绪目标：孤独、后劲）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】声音变空旷\n【风格】电影写实，冷峻悬疑，高质感，冷色环境光扩散，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    },
+    {
+      "shot_id": "S008",
+      "start": 52.5,
+      "end": 60.0,
+      "story_function": "留下结尾钩子",
+      "shot_size": "中景",
+      "shot_framing": "暗部保留取景",
+      "camera_movement": "缓慢拉出",
+      "camera_angle": "低角度",
+      "lens_size": "50mm标准镜头",
+      "composition": "主体停在画面中央，暗部保留未知信息",
+      "lighting_type": "轮廓光",
+      "lighting_condition": "低照度剪影",
+      "lighting": "轮廓光压住面部细节",
+      "action": "@女儿停在原地没有立刻动作，画面中的关键细节继续轻微变化；她想喊他，却发现父亲的手指轻轻动了一下",
+      "emotion": "悬疑、压抑、悬念收束",
+      "sound": "音乐戛然而止后保留环境音",
+      "style": "电影写实，冷峻悬疑，高质感，轮廓光压住面部细节，电影写实风格，画面清晰流畅",
+      "references": [
+        "【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg",
+        "【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg",
+        "【场景参考图】outputs/ref/场景_昏暗室内空间.jpg",
+        "【道具参考图】outputs/ref/道具_遗书.jpg"
+      ],
+      "prompt": "【52.5-60s】\n【运镜】中景，缓慢拉出，低角度，50mm标准镜头\n【画面】@女儿停在原地没有立刻动作，画面中的关键细节继续轻微变化；她想喊他，却发现父亲的手指轻轻动了一下（取景：暗部保留取景；位置关系：主体停在画面中央，暗部保留未知信息；情绪目标：悬疑、压抑、悬念收束）\n【参考图】\n【角色参考图（三视图）】outputs/ref/角色_女儿_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_男主角_三视图.jpg\n【角色参考图（三视图）】outputs/ref/角色_父亲_三视图.jpg\n【场景参考图】outputs/ref/场景_昏暗室内空间.jpg\n【道具参考图】outputs/ref/道具_遗书.jpg\n【音效】音乐戛然而止后保留环境音\n【风格】电影写实，冷峻悬疑，高质感，轮廓光压住面部细节，电影写实风格，画面清晰流畅",
+      "shotbench_score": {
+        "shot_size": 10,
+        "shot_framing": 10,
+        "camera_angle": 10,
+        "lens_size": 10,
+        "lighting_type": 10,
+        "lighting_condition": 10,
+        "composition": 10,
+        "camera_movement": 10
+      },
+      "quality_score": 10,
+      "quality_notes": [
+        "通过：镜头结构完整，符合 Seedance2.0 六标签、I2V 动静分离和 ShotBench 八维镜头标准。"
+      ]
+    }
+  ]
+}

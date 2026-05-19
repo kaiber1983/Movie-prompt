@@ -1,0 +1,18 @@
+[project]
+name = "ai-film-prompt-director"
+version = "0.1.0"
+description = "Multi-agent director system for generating cinematic Seedance 2.0 prompts from scripts."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "typer>=0.12.0",
+  "rich>=13.7.0",
+  "pydantic>=2.7.0"
+]
+
+[project.scripts]
+film-director = "film_prompt_director.cli:app"
+
+[build-system]
+requires = ["setuptools>=69.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
